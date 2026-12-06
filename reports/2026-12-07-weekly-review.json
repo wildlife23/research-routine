@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "total_papers": 7,
+  "total_fields": 4,
+  "top3": [
+    {"title": "Reevaluating the suitability of amphibians and reptiles for translocation (Winand et al., 2026, Conservation Biology)",
+     "reason": "2007–2023년 양서·파충류 이주(translocation) 313건 사례를 종합한 연구. 보전 목적 이주의 고성공률은 19%였고 개발 대응(mitigation) 이주는 4단계 성공 사례가 0건이었다. 비바리뱀 대체서식지·이주 계획을 세울 때 '이주는 최후 수단이며 장기 모니터링이 필수'라는 근거로 바로 쓸 수 있다."},
+    {"title": "Mapping Landscape Connectivity for the Conservation of Suitable Habitats of the Rusty-Spotted Cat (Chatterjee et al., 2026, Ecology and Evolution)",
+     "reason": "이번 검색 기간(2026-12-01 최초 게재)에 들어온 연구. 서식적합성 모델과 경관 연결성 분석을 결합해 핵심 서식지 군집과 병목 구간을 찾아냈다. 비바리뱀 서식지 분석에 쓰는 SDM→저항면→회랑 워크플로와 그대로 맞물린다."},
+    {"title": "Upper forest canopy drives breeding success of reintroduced hihi on Tiritiri Matangi (University of Sheffield·ZSL, 2026, Journal of Applied Ecology)",
+     "reason": "이번 검색 기간(2026-12-04 보도) 연구. 재도입 개체군의 번식 성공을 좌우하는 요인이 수종 구성이 아니라 상층 수관 구조였다. 복원지 평가는 식생 '구성'보다 '구조'(원격탐사로 측정 가능)를 봐야 한다는 시사점이 있다."}
+  ],
+  "fields": [
+    {
+      "name": "경관생태학·서식지 연결성",
+      "papers": [
+        {"title": "Mapping Landscape Connectivity for the Conservation of Suitable Habitats of the Rusty-Spotted Cat",
+         "meta": "Chatterjee et al. / Ecology and Evolution / 2026 (2026-12-01 최초 게재, 검색 기간 내) / 10.1002/ece3.74828",
+         "objective": "인도 내 녹슨점박이고양이(Prionailurus rubiginosus)의 적합 서식지를 파악하고, 서식지 사이의 경관 연결성을 평가해 보전 우선지역을 도출한다.",
+         "method": "출현자료 기반 서식적합성 모델링과 이를 저항면으로 변환한 경관 연결성 분석(회랑·병목 탐지). ※ 웹 검색 요약 기반이며 원문은 접근 차단으로 확인하지 못함.",
+         "results": "① 주요 서식지 군집 3곳을 핵심 거점으로 확인. ② 군집 사이에 연결성 병목 구간 여러 곳을 찾아냄. ③ 병목 구간이 개체군 간 이동을 제한하는 핵심 관리 대상으로 제시됨.",
+         "implications": "소형·은밀한 육식동물도 SDM과 연결성 분석을 결합하면 보호구역 밖 회랑과 병목을 정량적으로 짚어낼 수 있다. 회랑 복원 우선순위 결정에 바로 쓸 수 있는 틀이다.",
+         "relevance": "비바리뱀처럼 탐지율이 낮은 종의 서식적합성→연결성 분석 워크플로 참고자료. 제주 오름·곶자왈 사이 병목 탐지에 응용할 수 있음. 후속 검토 필요: 예(원문 방법론 확인)."},
+        {"title": "Integrating land-use and climate connectivity to link protected areas at the country level",
+         "meta": "저자 미확인 / Landscape Ecology 41:218 / 2026 (2026-10-21 게재, 2026-12-06 정정본 공개 — 원 논문은 검색 기간 외) / 10.1007/s10980-026-02473-1",
+         "objective": "국가 단위에서 토지이용 기반 연결성과 기후 연결성을 통합해 보호구역 간 연결 네트워크를 설계한다.",
+         "method": "토지이용 저항면 기반 연결성과 기후 유사도 기반 이동경로(기후 연결성)를 중첩·통합하는 국가 규모 공간분석.",
+         "results": "① 토지이용·기후 연결성을 함께 고려하면 보호구역 연결 우선지역이 달라짐. ② 교란 핫스폿이 회랑의 질을 떨어뜨릴 수 있음을 지적. ③ NDVI 같은 서식지 질 지표를 함께 쓸 것을 권고.",
+         "implications": "현재 경관만 보고 회랑을 설계하면 기후변화 아래에서 실효성이 떨어질 수 있다. 기후 연결성을 함께 고려해야 한다.",
+         "relevance": "제주 비바리뱀 서식지 네트워크를 설계할 때 기후 시나리오 기반 연결성을 추가하는 근거가 됨. 후속 검토 필요: 예."}
+      ]
+    },
+    {
+      "name": "파충류·양서류 보전(뱀 서식지 포함)",
+      "papers": [
+        {"title": "Reevaluating the suitability of amphibians and reptiles for translocation",
+         "meta": "Winand M., Wren S., Saffarzadeh M., Woodley M.E., Martin T.G., Germano J.M. / Conservation Biology / 2026 (2026년 10월 보도, 검색 기간 외) / 10.1111/cobi.70396",
+         "objective": "양서·파충류 이주가 장기적으로 보전 성과를 내는지, 목적(보전·개발 대응·연구)에 따라 성공률이 어떻게 다른지 재평가한다.",
+         "method": "2007–2023년 문헌을 검토해 이주 사례 313건을 수집하고, Miller et al.(2014)의 단계별 성공 평가 틀(1–4단계)을 적용했다.",
+         "results": "① 대부분 보전 목적이었고 북미·오세아니아·유럽의 파충류 사례에 치우침. ② 보전 이주의 고성공(3–4단계)은 19%였고, 개발 대응 이주는 3단계 6%, 4단계 0%. ③ 이주 후 모니터링이 부족한 사례가 많아 정착 여부를 판단할 수 없었음.",
+         "implications": "개발 대응 이주는 장기 성공 근거가 거의 없다. 서식지 보전·회피를 우선하고, 불가피할 때만 서식지 복원·조성과 장기 모니터링을 함께 해야 한다.",
+         "relevance": "비바리뱀 개발사업 협의, 대체서식지 조성, 이주 방류 계획의 정책 근거로 핵심 문헌. 후속 검토 필요: 예(원문의 뱀류 사례 확인)."},
+        {"title": "Exploring Snake Species Diversity, Habitat Suitability, and Threats in Two Protected Forests of Southeastern Bangladesh Using Field Observations and Ensemble Learning",
+         "meta": "Rana et al. / Ecology and Evolution / 2026 (2026-11-17 게재, 검색 기간 외) / 10.1002/ece3.74697",
+         "objective": "방글라데시 남동부 보호림 두 곳(Kaptai 국립공원, Dudhpukuria-Dhopachhari 야생동물보호구역)의 뱀 다양성, 서식지 선호, 위협요인을 파악한다.",
+         "method": "2023년 11월–2024년 12월 현장조사와 앙상블 머신러닝 기반 서식적합성 모델링.",
+         "results": "① 208개체, 36종을 기록했으며 국가 미기록 종 포함(보도에 따라 2–4종). ② 산림 가장자리와 산지 계류에서 종 풍부도와 균등도가 가장 높았음. ③ 산림 벌채, 화재, 농지 확장, 농약, 로드킬, 불법 벌목이 주요 위협.",
+         "implications": "보호구역 대부분에 기초 생물다양성 자료가 없다. 현장조사와 앙상블 SDM을 결합하면 적은 자료로도 관리 우선지역을 정할 수 있다.",
+         "relevance": "뱀류 앙상블 SDM 적용 사례이자 가장자리·계류 서식지 선호 근거로, 비바리뱀 미시서식지 분석과 비교해볼 만함. 후속 검토 필요: 아니오."}
+      ]
+    },
+    {
+      "name": "멸종위기종 복원·재도입",
+      "papers": [
+        {"title": "Upper forest canopy drives breeding success of reintroduced hihi (Notiomystis cincta) on Tiritiri Matangi",
+         "meta": "Hemmings N.(교신저자) 외, University of Sheffield·ZSL / Journal of Applied Ecology / 2026 (2026-12-04 보도, 검색 기간 내) / DOI 미확인(원문 접근 차단) — 제목은 보도 내용으로 정리함",
+         "objective": "수십 년간 자연 천이로 복원된 섬 숲에서 재도입된 멸종위기 조류 hihi의 번식 성공을 결정하는 서식지 요인을 밝힌다.",
+         "method": "티리티리마탕기 섬 개체군의 장기 번식 모니터링 자료와 둥지 주변 식생 구조(상층 수관 높이·밀도)·수종 구성 자료의 연관성 분석.",
+         "results": "① 번식 성공의 핵심 요인은 수종 구성이 아니라 상층 수관 구조였음. ② 자연 재생으로 형성된 높고 빽빽한 수관일수록 부화율과 이소율이 높았음. ③ 기후변화 아래에서 번식이 지속될 지역을 예측하는 데 쓸 수 있음.",
+         "implications": "복원지 평가는 식재 수종 목록보다 서식지 구조를 지표로 삼아야 한다. 자연 재생이 장기적으로 재도입 성공을 뒷받침할 수 있다.",
+         "relevance": "구조 지표(LiDAR·위성 기반 수관고 등)로 복원지 질을 평가하는 접근은 비바리뱀 서식지(초지–관목 모자이크) 구조 평가에도 응용할 수 있음. 후속 검토 필요: 예(DOI·원문 확인)."}
+      ]
+    },
+    {
+      "name": "담수어류 서식지 복원·종분포모델",
+      "papers": [
+        {"title": "Long-term responses of stream fish to habitat restoration in boreal streams (Freshwater Biology, 24년 장기연구)",
+         "meta": "저자 미확인 / Freshwater Biology / 2026 (약 2026년 10월 게재, 검색 기간 외) / 10.1111/fwb.70318 — 제목은 검색 요약 기반으로 정리함",
+         "objective": "핀란드 북부 하천 6곳에서 서식지 복원이 어류 풍부도에 미치는 장기 효과를 평가한다.",
+         "method": "복원 구간과 대조 구간을 24년간 비교한 장기 모니터링(BACI 유사 설계)과 수온·유량 공변량 분석.",
+         "results": "① 복원 직후 어류 풍부도가 늘었지만 일시적이었음. ② 장기 감소 폭은 복원 구간이 대조 구간보다 작았음. ③ 수온과 가을 최소유량도 어류 풍부도와 관련됨.",
+         "implications": "복원 효과는 '증가'보다 '감소 완충' 형태로 나타날 수 있다. 수문·기후 요인을 함께 관리해야 하고 장기 모니터링이 필수다.",
+         "relevance": "복원사업 성과를 평가하는 설계(장기 대조구, 공변량 통제)는 비바리뱀 대체서식지 성과 평가에도 그대로 적용할 수 있음. 후속 검토 필요: 아니오."},
+        {"title": "Species Distribution Models to Identify Drivers and Forms of Plant Species Rarity: Opportunities, Limitations and Research Needs",
+         "meta": "Taddeo et al. / Diversity and Distributions 32(10) / 2026 (2026-10-07 게재, 검색 기간 외) / 10.1111/ddi.70275",
+         "objective": "SDM으로 희귀성(분포 범위, 서식지 특이성, 개체군 크기)의 유형과 원인을 밝힐 수 있는지 검토하고 연구 과제를 제시한다.",
+         "method": "SDM을 희귀종 연구에 적용한 문헌의 체계적 검토(리뷰).",
+         "results": "① SDM은 희귀성의 공간적 형태를 구분하는 데 유용함. ② 표본 부족, 공간 편향, 생물적 상호작용 누락이 주요 한계. ③ 자료 통합, 공정 기반 모델, 검증 자료 확충이 필요함.",
+         "implications": "희귀종 SDM 결과를 보전 판단에 쓸 때는 자료 한계와 불확실성을 명시해야 한다.",
+         "relevance": "출현기록이 적은 비바리뱀 SDM의 한계 논의와 방법 선택(자료 통합·불확실성 표기)에 참고. 식물 대상이지만 방법론은 그대로 옮겨 쓸 수 있음. 후속 검토 필요: 아니오."}
+      ]
+    },
+    {
+      "name": "검색 한계 및 참고사항",
+      "papers": [
+        {"title": "이번 주 검색 범위와 한계 안내",
+         "meta": "자동 루틴 메모 / 2026-12-07",
+         "objective": "2026-11-30~12-06(7일) 동안 지정 저널과 키워드로 신규 논문을 검색함.",
+         "method": "웹 검색만 사용. 실행 환경의 네트워크 정책 때문에 Crossref API와 출판사 사이트(Springer, Wiley, ScienceDirect)에 직접 접근할 수 없었음.",
+         "results": "검색 기간 안에 게재가 확인된 논문은 2편(Chatterjee et al.; hihi 연구)뿐이었음. 나머지 6편은 2026년 10–11월에 나온 주요 논문으로 보완했고, 각 논문의 meta에 게재일을 표시함. DOI나 저자가 확인되지 않은 항목은 '미확인'으로 표시함.",
+         "implications": "참고: USFWS가 2026-12-04 piebald madtom, Blanding's turtle, Cascade·Columbia torrent salamander 등 6종의 ESA 등재를 제안함(논문 아님).",
+         "relevance": "다음 주부터 원문 검증 정확도를 높이려면 루틴 환경의 네트워크 허용 목록에 api.crossref.org, onlinelibrary.wiley.com, link.springer.com, www.sciencedirect.com 추가를 권장함."}
+      ]
+    }
+  ],
+  "zotero": [
+    {"title": "Reevaluating the suitability of amphibians and reptiles for translocation", "author": "Winand M.; Wren S.; Saffarzadeh M.; Woodley M.E.; Martin T.G.; Germano J.M.", "journal": "Conservation Biology", "year": "2026", "doi": "10.1111/cobi.70396"},
+    {"title": "Mapping Landscape Connectivity for the Conservation of Suitable Habitats of the Rusty-Spotted Cat", "author": "Chatterjee et al.", "journal": "Ecology and Evolution", "year": "2026", "doi": "10.1002/ece3.74828"},
+    {"title": "Upper forest canopy drives breeding success of reintroduced hihi (가제)", "author": "Hemmings N. et al.", "journal": "Journal of Applied Ecology", "year": "2026", "doi": "미확인"},
+    {"title": "Integrating land-use and climate connectivity to link protected areas at the country level", "author": "미확인", "journal": "Landscape Ecology", "year": "2026", "doi": "10.1007/s10980-026-02473-1"},
+    {"title": "Exploring Snake Species Diversity, Habitat Suitability, and Threats in Two Protected Forests of Southeastern Bangladesh Using Field Observations and Ensemble Learning", "author": "Rana et al.", "journal": "Ecology and Evolution", "year": "2026", "doi": "10.1002/ece3.74697"},
+    {"title": "Long-term responses of stream fish to habitat restoration in boreal streams (가제)", "author": "미확인", "journal": "Freshwater Biology", "year": "2026", "doi": "10.1111/fwb.70318"},
+    {"title": "Species Distribution Models to Identify Drivers and Forms of Plant Species Rarity: Opportunities, Limitations and Research Needs", "author": "Taddeo et al.", "journal": "Diversity and Distributions", "year": "2026", "doi": "10.1111/ddi.70275"}
+  ]
+}
